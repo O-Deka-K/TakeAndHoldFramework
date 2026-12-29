@@ -116,6 +116,9 @@ namespace TNHFramework.Patches
 
         public static int EquipSosigClothing(List<string> options, SosigLink link, int index, bool wearAll)
         {
+            if (!options.Any())
+                return -1;
+
             if (wearAll)
             {
                 foreach (string clothing in options)
