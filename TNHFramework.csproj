@@ -133,7 +133,7 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="Stratum">
-      <HintPath>$(ProfileString)\Stratum-Stratum\Stratum.dll</HintPath>
+      <HintPath>lib\Stratum.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEngine, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
