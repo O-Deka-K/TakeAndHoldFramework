@@ -162,7 +162,7 @@ namespace TNHFramework.Patches
             GameObject panelGO = Object.Instantiate(manager.OBS_GameMode.transform.parent.gameObject, manager.OBS_GameMode.transform.parent.parent);
             panelGO.name = "TNHF_OptionsPanel";
             Transform panel = panelGO.transform;
-            panel.position = new Vector3(-2.4396f, 1.046f, 6.331f);  //-2.442f
+            panel.position = new Vector3(-2.4396f, 1.046f, 6.331f);
             panel.eulerAngles = new Vector3(0, 270, 0);
 
             // Delete everything we don't need, and get references to the Text objects we do need
@@ -352,7 +352,7 @@ namespace TNHFramework.Patches
         private static void SetUnlimitedTokens(bool enabled)
         {
             OptionName.text = "Unlimited Tokens";
-            OptionDescription.text = "Spawn with 999999 tokens. (Default: Disabled)";
+            OptionDescription.text = "Spawn with 999999 tokens. Scoring is disabled. (Default: Disabled)";
             TNHFramework.UnlimitedTokens.Value = enabled;
         }
 
