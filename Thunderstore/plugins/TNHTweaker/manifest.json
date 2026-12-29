@@ -1,0 +1,20 @@
+﻿{
+  "guid": "h3vr.tnhtweaker.deli",
+  "version": "1.8.0",
+  "require": "0.4.1",
+  "dependencies": {
+  },
+  "name": "TNH Tweaker",
+  "description": "An H3VR mod for Tweaking the Take And Hold gamemode",
+  "source_url": "https://github.com/devyndamonster/TakeAndHoldTweaker",
+  "authors": [ 
+    "Devyn Myers"
+  ],
+  "assets": {
+    "patcher": {},
+    "setup": {
+      "TNHFramework.dll": "deli:assembly"
+    },
+    "runtime": {}
+  }
+}

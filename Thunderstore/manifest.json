@@ -1,0 +1,13 @@
+{
+    "name": "TNHFramework",
+    "author": "ISD",
+    "version_number": "0.121.0",
+    "website_url": "https://github.com/O-Deka-K/TakeAndHoldFramework",
+    "description": "A framework for modifying Take & Hold, successor to Take & Hold Tweaker. Updated for H3VR 1.0 (build 121).",
+    "dependencies": [
+        "DeliCollective-Deli-0.4.3",
+        "Stratum-Stratum-1.1.1",
+        "devyndamonster-OtherLoader-1.3.7",
+        "ODekaK-MagazinePatcher-0.3.3"
+    ]
+}
