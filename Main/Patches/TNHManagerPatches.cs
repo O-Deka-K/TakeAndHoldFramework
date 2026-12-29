@@ -19,11 +19,6 @@ namespace TNHFramework.Patches
         [HarmonyPrefix]
         public static bool DelayedInit_AddReturnToLobby(bool ___m_hasInit)
         {
-            // Set Return to Lobby item in wrist menu
-            GM.CurrentSceneSettings.OverridesGoBackToMainMenu = true;
-            GM.CurrentSceneSettings.OverrideReturnToSceneDisplayText = "Return To Lobby";
-            GM.CurrentSceneSettings.OverrideReturnToSceneName = "TakeAndHold_Lobby_2";
-
             if (!___m_hasInit)
             {
                 TNHFramework.SavedConfig.Load();
