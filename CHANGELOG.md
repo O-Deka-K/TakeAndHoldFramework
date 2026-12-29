@@ -209,3 +209,8 @@
 
 - Moved character holo so it doesn't clip into the new menu.
 - Reverted boss fixes due to being fixed in H3VR 120p3.
+
+## [0.121.0] - 2026-12-29
+
+- Compiled under H3VR Update 121. No changes to TNHFramework were needed.
+- Fixed bug equipping sosig clothing, which could cause brainless sosigs to spawn endlessly.

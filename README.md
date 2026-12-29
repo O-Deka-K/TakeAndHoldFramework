@@ -10,11 +10,11 @@ A successor to DevynDaMonster's [TNHTweaker](https://thunderstore.io/c/h3vr/p/de
 
 ## H3VR Build Version
 
-This is for H3VR build 120p3 and up, which is currently on Main branch (as of Jul 2026). It will NOT work on any other branch, as there are many incompatible changes.
+This is for H3VR update 120 and up. The Default Public Version is update 121 (as of Dec 2026). It will NOT work on updates 119p5 and below, as there are many incompatible changes. It may work on Experimental, depending on what the changes are.
 
 ## What is this?
 
-This is the successor to TNHTweaker. It is forked from the original code, and has additions like Institution support and a new character selection UI. It also has a lot of bugfixes compared to TNHTweaker, and is up to date with the latest changes in build 120p3.
+This is the successor to TNHTweaker. It is forked from the original code, and has additions like Institution support and Rampart/Blitz modes. It also has a lot of bugfixes compared to TNHTweaker, and is up to date with the latest changes in update 121.
 
 As Devyn is no longer working on H3VR mods, this is will be more up-to-date than TNHTweaker.
 
@@ -24,7 +24,7 @@ Short version:
 - Leave it installed. TNHFramework will handle everything for you.
 
 Long version:
-- TNHFramework has a patcher included that will modify TNHTweaker's files. If you want to disable TNHFramework and just run TNHTweaker, you should disable TNHFramework, and then disable TNHTweaker and re-enable it again.
+- TNHFramework has a patcher included that will modify TNHTweaker's files. TNHTweaker isn't needed anymore but if you uninstall it, it may be installed again automatically if you download another character from Thunderstore. Just leave it installed.
 
 ## Features
 
