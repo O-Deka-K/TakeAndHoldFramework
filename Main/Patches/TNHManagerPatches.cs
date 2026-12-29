@@ -446,10 +446,10 @@ namespace TNHFramework.Patches
                 SosigPatches.EquipSosigClothing(outfitConfig.Backpacks, sosig.Links[1], -1, outfitConfig.ForceWearAllBackpacks);
 
             if (outfitConfig.TorosDecoration.Any() && outfitConfig.Chance_TorosDecoration >= Random.value)
-                SosigPatches.EquipSosigClothing(outfitConfig.Backpacks, sosig.Links[1], -1, outfitConfig.ForceWearAllTorosDecorations);
+                SosigPatches.EquipSosigClothing(outfitConfig.TorosDecoration, sosig.Links[1], -1, outfitConfig.ForceWearAllTorosDecorations);
 
             if (outfitConfig.Belt.Any() && outfitConfig.Chance_Belt >= Random.value)
-                SosigPatches.EquipSosigClothing(outfitConfig.Backpacks, sosig.Links[2], -1, outfitConfig.ForceWearAllBelts);
+                SosigPatches.EquipSosigClothing(outfitConfig.Belt, sosig.Links[2], -1, outfitConfig.ForceWearAllBelts);
 
             // Set up the sosig's orders
             if (IsAssault)
